@@ -140,6 +140,8 @@ MonoBehaviour:
   lineWidth: 0.15
   minimumPointDistance: 0.08
   drawingPlaneZ: 0
+  playerTransform: {fileID: 0}
+  maxDrawingDistance: 3
   sortingLayerName: Default
   sortingOrder: 10
   paperMasks:
@@ -345,6 +347,7 @@ Transform:
   - {fileID: 142069869496574509}
   - {fileID: 7438547626593964414}
   - {fileID: 3299561148089165195}
+  - {fileID: 9067272234266702281}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &2798925602048005791
@@ -533,6 +536,53 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 1ab18966837d5d144a93ad6b82843f95, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::RespawnManager
+--- !u!1 &8176116490401503813
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 9067272234266702281}
+  - component: {fileID: 4013431440161553504}
+  m_Layer: 0
+  m_Name: ControlsMenu
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &9067272234266702281
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8176116490401503813}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 290.18546, y: 338.59494, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 5270592631785573331}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4013431440161553504
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8176116490401503813}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3d68a8a13a563e94abc1467b98b28c6b, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ControlsMenu
+  controlsPanel: {fileID: 7545476001916164507, guid: c84db90a1cf5ad944917acf32899c930, type: 3}
+  openControlsButton: {fileID: 0}
+  closeControlsButton: {fileID: 0}
 --- !u!1 &8180558992186402463
 GameObject:
   m_ObjectHideFlags: 0

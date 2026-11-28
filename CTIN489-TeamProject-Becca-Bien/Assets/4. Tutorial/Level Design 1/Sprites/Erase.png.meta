@@ -120,9 +120,9 @@ TextureImporter:
       name: Erase_0
       rect:
         serializedVersion: 2
-        x: 89
+        x: 529
         y: 192
-        width: 777
+        width: 337
         height: 350
       alignment: 0
       pivot: {x: 0.5, y: 0.5}

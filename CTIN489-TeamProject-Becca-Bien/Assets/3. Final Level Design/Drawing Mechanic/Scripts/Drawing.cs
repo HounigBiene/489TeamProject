@@ -83,6 +83,13 @@ public class Drawing : MonoBehaviour
 
     private void Update()
     {
+        //disable drawing when paused
+        if (Time.timeScale == 0f)
+        {
+            EndStroke();
+            return;
+        }
+
         Mouse mouse = Mouse.current;
         PlayerPencil player = PlayerPencil.Instance;
 
