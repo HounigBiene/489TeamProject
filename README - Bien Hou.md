@@ -1,3 +1,3 @@
-This week I worked on finalizing opening and ending scenes with narration and speech bubbles, connected all scenes to flow end to end, added new assets and collectables, and adjusted our telemetry
+This week I worked on adjusting dialogue location and adding more information about flowers based on the beta playtest feedback, and also added a controls menu in act1 for players to reference controls.
 
-Next week I will work on the game trailer
+Next week I will continue working on the final trailer and any final touches to the game
