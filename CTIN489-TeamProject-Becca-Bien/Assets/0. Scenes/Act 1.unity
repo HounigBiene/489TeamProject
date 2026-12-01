@@ -5758,7 +5758,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 97397563772438693, guid: 4cea5447fa947c746aabb90e8c437a81, type: 3}
       propertyPath: m_IsActive
-      value: 1
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 655340408896220584, guid: 4cea5447fa947c746aabb90e8c437a81, type: 3}
       propertyPath: m_Pivot.x
@@ -6851,8 +6851,8 @@ Transform:
   m_GameObject: {fileID: 769808591}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 121.5, y: 6.6, z: 0}
-  m_LocalScale: {x: 49.00903, y: 1.0452302, z: 1.0452302}
+  m_LocalPosition: {x: 133.2, y: 6, z: 0}
+  m_LocalScale: {x: 32.03778, y: 1.0452302, z: 1.0452302}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -10178,7 +10178,7 @@ Transform:
   m_GameObject: {fileID: 1267254098}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: 101.21, y: 8.09, z: 0}
+  m_LocalPosition: {x: 102.01, y: 8.43, z: 0}
   m_LocalScale: {x: 0.613875, y: 0.613875, z: 0.613875}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -13436,7 +13436,7 @@ Transform:
   m_GameObject: {fileID: 1566851902}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.109002195, w: 0.9940415}
-  m_LocalPosition: {x: 177.14, y: -6.52, z: 0}
+  m_LocalPosition: {x: 173.91, y: -5.57, z: 0}
   m_LocalScale: {x: 0.5, y: 0.5, z: 0.5}
   m_ConstrainProportionsScale: 1
   m_Children: []
@@ -16043,7 +16043,7 @@ Transform:
   m_GameObject: {fileID: 1739867345}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.42708105, w: 0.9042133}
-  m_LocalPosition: {x: 26.016167, y: 15.116945, z: 0.01}
+  m_LocalPosition: {x: 26.29, y: 15.2, z: 0.01}
   m_LocalScale: {x: 1.0132998, y: 1.0132998, z: 1.0133}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -17400,7 +17400,7 @@ GameObject:
   - component: {fileID: 1904457290}
   - component: {fileID: 1904457289}
   m_Layer: 0
-  m_Name: KillZone (4)
+  m_Name: Colored Pencil Trigger
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17534,8 +17534,8 @@ Transform:
   m_GameObject: {fileID: 1904457288}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0.7071068, w: 0.7071068}
-  m_LocalPosition: {x: 55.7, y: 6.5, z: 0}
-  m_LocalScale: {x: 11.489086, y: 1, z: 1}
+  m_LocalPosition: {x: 60.26, y: 6.4, z: 0}
+  m_LocalScale: {x: 11.489086, y: 0.35625, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -19100,9 +19100,9 @@ SceneRoots:
   - {fileID: 835409103}
   - {fileID: 2139412724}
   - {fileID: 521243105}
-  - {fileID: 1904457292}
   - {fileID: 769808595}
   - {fileID: 197382404}
+  - {fileID: 1904457292}
   - {fileID: 1547562410}
   - {fileID: 613211460}
   - {fileID: 1161648261}
