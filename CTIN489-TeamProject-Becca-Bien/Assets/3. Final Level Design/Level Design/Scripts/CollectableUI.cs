@@ -8,11 +8,21 @@ public class CollectableUI : MonoBehaviour
     void Awake()
     {
         itemImage = GetComponent<Image>();
+
+        if (itemImage == null)
+        {
+            Debug.LogError("Missing Image component on " + gameObject.name + "! Please add an Image component.");
+            return;
+        }
+
         itemImage.color = Color.black;
     }
 
     public void SetCollected()
     {
-        itemImage.color = Color.white;
+        if (itemImage != null)
+        {
+            itemImage.color = Color.white;
+        }
     }
 }

@@ -5,6 +5,9 @@ public class SparkStoryTrigger : MonoBehaviour
     [Header("Dialogue Settings")]
     public Sprite characterProfile;
 
+    [Header("UI Reveal")]
+    public GameObject sparkSlotsUI;
+
     // even if the object is destroyed!
     private bool hasSeenSparkDialogue = false;
 
@@ -26,6 +29,12 @@ public class SparkStoryTrigger : MonoBehaviour
         if (hasSeenSparkDialogue) return;
 
         hasSeenSparkDialogue = true;
+
+        // turn on the sparks items list
+        if (sparkSlotsUI != null)
+        {
+            sparkSlotsUI.SetActive(true);
+        }
 
         if (DialogueManager.Instance != null)
         {
