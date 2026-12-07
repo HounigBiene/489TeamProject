@@ -11,6 +11,7 @@ public class AudioManager : MonoBehaviour
     public AudioClip pencilPickupSound;
     public AudioClip coloringSound;
     public AudioClip sharpenerSound;
+    public AudioClip revealSound;
 
     void Awake()
     {
@@ -38,6 +39,7 @@ public class AudioManager : MonoBehaviour
     public void PlayPencilPickupSound() => PlaySound(pencilPickupSound);
     public void PlayColoringSound() => PlaySound(coloringSound);
     public void PlaySharpenerSound() => PlaySound(sharpenerSound);
+    public void PlayRevealSound() => PlaySound(revealSound);
 
     void PlaySound(AudioClip clip)
     {

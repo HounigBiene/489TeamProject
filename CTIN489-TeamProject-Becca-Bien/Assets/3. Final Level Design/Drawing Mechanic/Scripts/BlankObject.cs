@@ -10,7 +10,10 @@ public class BlankObject : MonoBehaviour
     
     [Header("Visuals")]
     public Sprite blankSprite;     
-    public Sprite coloredSprite;   
+    public Sprite coloredSprite;
+
+    [Header("Collectible Reward")]
+    public GameObject collectibleToReveal;
 
     private SpriteRenderer spriteRenderer;
     private Collider2D objectCollider;
@@ -83,7 +86,20 @@ public class BlankObject : MonoBehaviour
         
         if (AudioManager.Instance != null)
             AudioManager.Instance.PlayColoringSound();
-        
+
+        if (collectibleToReveal != null)
+        {
+            collectibleToReveal.SetActive(true);
+
+            Debug.Log(
+                "Collectible revealed after coloring " +
+                gameObject.name
+            );
+        }
+
+        if (AudioManager.Instance != null)
+            AudioManager.Instance.PlayRevealSound();
+
         Debug.Log("Colored " + gameObject.name + " with " + requiredColor);
     }
 }
