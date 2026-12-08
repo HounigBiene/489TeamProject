@@ -39,7 +39,10 @@ public class AudioManager : MonoBehaviour
     public void PlayPencilPickupSound() => PlaySound(pencilPickupSound);
     public void PlayColoringSound() => PlaySound(coloringSound);
     public void PlaySharpenerSound() => PlaySound(sharpenerSound);
-    public void PlayRevealSound() => PlaySound(revealSound);
+    public void PlayRevealSound()
+    {
+        audioSource.PlayOneShot(revealSound, 0.7f);
+    }
 
     void PlaySound(AudioClip clip)
     {
