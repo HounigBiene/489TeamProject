@@ -1599,7 +1599,7 @@ Transform:
   m_GameObject: {fileID: 717088476}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: 0.0013702915, w: 0.99999905}
-  m_LocalPosition: {x: -3.38, y: 2.18, z: 0}
+  m_LocalPosition: {x: -3.4, y: -3.5, z: 0}
   m_LocalScale: {x: 1.5516874, y: 1.5385327, z: 2.1337836}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -3097,6 +3097,7 @@ MonoBehaviour:
   pencilPickupSound: {fileID: 8300000, guid: f01d263678a4f114db5119bb2226184b, type: 3}
   coloringSound: {fileID: 8300000, guid: 41f01a072d3233a419411855d0d6b261, type: 3}
   sharpenerSound: {fileID: 8300000, guid: b6bcdfecd5c234042bcc4bd044b5f3d2, type: 3}
+  revealSound: {fileID: 0}
 --- !u!4 &1366164170
 Transform:
   m_ObjectHideFlags: 0
